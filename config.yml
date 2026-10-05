@@ -1,0 +1,68 @@
+# Конфигурация агрегатора. Любой параметр можно переопределить;
+# отсутствующие берутся из дефолтов (src/config.py).
+
+core:
+  type: sing-box          # ядро для проверок (поддерживается sing-box)
+  binary: sing-box        # имя/путь бинаря в PATH
+  socks_port_start: 20000 # базовый порт (по факту берутся свободные порты)
+
+search:
+  enabled: true
+  code_search: true       # поиск по коду (нужен GITHUB_TOKEN)
+  repo_search: true       # поиск по репозиториям
+  per_query_pages: 2      # страниц на запрос (по 100 результатов)
+  per_page: 100
+  queries:
+    - "vless://"
+    - "vmess://"
+    - "trojan://"
+    - "ss://"
+    - "hysteria2://"
+    - "v2ray subscription"
+    - "free v2ray configs"
+
+fetch:
+  timeout: 20
+  max_sources: 500        # максимум источников за прогон
+  cache_dir: .cache
+
+protocols:                # какие протоколы собирать
+  vless: true
+  vmess: true
+  trojan: true
+  shadowsocks: true
+  hysteria2: true
+
+limits:
+  max_servers_output: 200 # максимум серверов в итоговой подписке
+  total_time_budget_sec: 2400  # общий лимит времени проверки (укладываемся в Actions)
+  tcp:
+    concurrency: 200      # параллельность этапа 1 (TCP)
+    timeout: 3
+  check:
+    concurrency: 32       # сколько серверов проверять ядром одновременно
+    timeout: 10
+    core_startup_timeout: 8
+
+checks:
+  base:
+    url: https://www.gstatic.com/generate_204
+  telegram:
+    enabled: true
+    http_endpoints:
+      - https://api.telegram.org
+      - https://web.telegram.org
+    dc_endpoints:         # дата-центры Telegram, порт 443
+      - "149.154.175.50:443"
+      - "149.154.167.51:443"
+      - "149.154.175.100:443"
+      - "91.108.4.1:443"
+    use_telethon: true    # задействовать Telethon, если заданы TG_API_ID/HASH
+  claude:
+    enabled: true
+
+geo:
+  db_path: geo/dbip.mmdb  # офлайн-база GeoIP (скачивается в workflow)
+
+output:
+  dir: output

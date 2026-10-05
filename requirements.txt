@@ -1,0 +1,8 @@
+httpx[socks]>=0.27
+python-socks[asyncio]>=2.4
+PyYAML>=6.0
+geoip2>=4.8
+# Опционально — только для MTProto-проверки Telegram (этап 3c):
+telethon>=1.36
+# Тесты:
+pytest>=8.0

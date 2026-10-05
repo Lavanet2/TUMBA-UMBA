@@ -1,0 +1,8 @@
+# Прямые raw-ссылки на известные подписки (по одной в строке).
+# Поддерживается обычный текст и base64. Строки с # игнорируются.
+#
+# Пример:
+# https://raw.githubusercontent.com/<user>/<repo>/main/sub.txt
+# https://example.com/subscription
+#
+# Добавляйте свои источники ниже:
