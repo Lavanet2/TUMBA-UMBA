@@ -1,0 +1,1 @@
+vless://f4c5605a-8424-441e-b23d-d6384d012c28@www.true.th:80?path=/&security=&encryption=none&host=dcm4kwis2exkw.cloudfront.net&type=ws#%F0%9F%87%B9%F0%9F%87%AD%20TH-01%20%7C%20VLESS%20%7C%20TG%20%E2%9C%85%20%7C%20AI%20%E2%9D%8C
