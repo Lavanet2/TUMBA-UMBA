@@ -1,2 +1,1 @@
-trojan://ff5aeddc-8fea-4d17-b504-1a9fdacca802@45.130.125.160:443?security=tls&sni=go.appsflyer.com.r3xxe.eu.cc&type=ws&path=/br-orcl&Host=go.appsflyer.com.r3xxe.eu.cc#%F0%9F%87%BA%F0%9F%87%B8%20US-08%20%7C%20TROJAN%20%7C%20TG%20%E2%9C%85%20%7C%20AI%20%E2%9D%8C
-trojan://vP!XvZBNdw.e*ddSgmH!@188.114.96.3:2096?security=tls&sni=n0q4XPrJ2D4X4PRCQ29L8JKCZd0.pAGES.dev&type=ws&path=/tr/ZFttmjSqvda5ohOQ%3Fed%3D2560&Host=n0q4XPrJ2D4X4PRCQ29L8JKCZd0.pAGES.dev#%F0%9F%87%BA%F0%9F%87%B8%20US-10%20%7C%20TROJAN%20%7C%20TG%20%E2%9C%85%20%7C%20AI%20%E2%9D%8C
+trojan://nwilryafgkyvuxauc8pz@69.164.240.85:50875?security=tls&insecure=1&allowInsecure=1&type=tcp&headerType=none&fp=chrome#%F0%9F%87%BA%F0%9F%87%B8%20US-137%20%7C%20TROJAN%20%7C%20TG%20%E2%9C%85%20%7C%20AI%20%E2%9D%8C
