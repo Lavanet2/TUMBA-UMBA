@@ -1,1 +1,0 @@
-trojan://nwilryafgkyvuxauc8pz@69.164.240.85:50875?security=tls&insecure=1&allowInsecure=1&type=tcp&headerType=none&fp=chrome#%F0%9F%87%BA%F0%9F%87%B8%20US-137%20%7C%20TROJAN%20%7C%20TG%20%E2%9C%85%20%7C%20AI%20%E2%9D%8C
