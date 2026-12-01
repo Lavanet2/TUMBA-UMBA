@@ -1,4 +1,1 @@
-hysteria2://dongtaiwang.com@62.210.124.146:22000?insecure=1&sni=www.microsoft.com#%F0%9F%87%AB%F0%9F%87%B7%20FR-06%20%7C%20HY2%20%7C%20TG%20%E2%9C%85%20%7C%20AI%20%E2%9D%8C
-hysteria2://M2NbFywBXjS9Ova8SgqRrQkp@178.17.58.55:443?sni=de-tg.fastlanehosting.ru#%F0%9F%87%A9%F0%9F%87%AA%20DE-24%20%7C%20HY2%20%7C%20TG%20%E2%9C%85%20%7C%20AI%20%E2%9D%8C
-hysteria2://M2NbFywBXjS9Ova8SgqRrQkp@de-tg.fastlanehosting.ru:443#%F0%9F%87%A9%F0%9F%87%AA%20DE-43%20%7C%20HY2%20%7C%20TG%20%E2%9C%85%20%7C%20AI%20%E2%9D%8C
-hysteria2://6ac6d17d-040c-4fab-940e-8f5d72c3fed6@135.126.21.107:443?insecure=0&sni=de2-balance.rezproffx.ru#%F0%9F%87%BA%F0%9F%87%B8%20US-34%20%7C%20HY2%20%7C%20TG%20%E2%9C%85%20%7C%20AI%20%E2%9D%8C
+hysteria2://dongtaiwang.com@62.210.124.146:22000?insecure=1&sni=www.microsoft.com#%F0%9F%87%AB%F0%9F%87%B7%20FR-07%20%7C%20HY2%20%7C%20TG%20%E2%9C%85%20%7C%20AI%20%E2%9D%8C

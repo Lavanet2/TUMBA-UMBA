@@ -1,1 +1,1 @@
-vless://9f749472-c636-4c5a-af51-7f8feefaac81@13.51.167.89:443?encryption=none&flow=xtls-rprx-vision&fp=&pbk=yMYWijK43WMI0voEhf7EEPvZCjo0vtCPoQibqqPlGn4&security=reality&sid=7c4e91ab&sni=www.samsung.com&type=tcp#%F0%9F%87%B8%F0%9F%87%AA%20SE-01%20%7C%20VLESS%20%7C%20TG%20%E2%9C%85%20%7C%20AI%20%E2%9D%8C
+ss://YWVzLTI1Ni1nY206WlJwZ2FCZUd4dEVOSVhndmhwa1pCS3o5R25XUlMyZFljeDlPK2EyaXdOND0@138.199.55.243:19999#%F0%9F%87%B8%F0%9F%87%AA%20SE-01%20%7C%20SS%20%7C%20TG%20%E2%9C%85%20%7C%20AI%20%E2%9D%8C
