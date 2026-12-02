@@ -1,1 +1,1 @@
-vless://861803b2-670c-452a-91e9-8a2b193b7d48@cz-next.mediastvor.cc:443?type=grpc&security=tls&sni=cz-next.mediastvor.cc&fp=firefox&alpn=h2&serviceName=r7Kp4mN9tQ2v&mode=gun#%F0%9F%87%A8%F0%9F%87%BF%20CZ-01%20%7C%20VLESS%20%7C%20TG%20%E2%9C%85%20%7C%20AI%20%E2%9D%8C
+vless://d6eb8a46-e6a4-4891-b22e-dfaa609c6afd@153.76.190.31:2083?path=/vless-ws&security=tls&encryption=none&insecure=0&fp=ios&type=ws&allowInsecure=0&sni=speedtestmark.com#%F0%9F%87%A8%F0%9F%87%BF%20CZ-01%20%7C%20VLESS%20%7C%20TG%20%E2%9C%85%20%7C%20AI%20%E2%9D%8C
