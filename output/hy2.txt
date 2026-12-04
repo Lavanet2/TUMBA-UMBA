@@ -1,3 +1,0 @@
-hysteria2://d283bbfe-d5cd-4576-bc1a-630a7a5ad829@209.33.171.73:443?sni=counterorder.newbuzideas.org&path=/#%F0%9F%87%AF%F0%9F%87%B5%20JP-13%20%7C%20HY2%20%7C%20TG%20%E2%9C%85%20%7C%20AI%20%E2%9D%8C
-hysteria2://36187bef1c708c82fd4099b9d70116ffd8c0f1f5bfd19cbb319eeb67899714f6@156.246.93.237:443?sni=jpk.wentibuxiaobuda.xyz#%F0%9F%87%AF%F0%9F%87%B5%20JP-19%20%7C%20HY2%20%7C%20TG%20%E2%9C%85%20%7C%20AI%20%E2%9D%8C
-hysteria2://dongtaiwang.com@62.210.124.146:22000?insecure=1&sni=www.microsoft.com#%F0%9F%87%AB%F0%9F%87%B7%20FR-05%20%7C%20HY2%20%7C%20TG%20%E2%9C%85%20%7C%20AI%20%E2%9D%8C
