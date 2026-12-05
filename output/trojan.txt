@@ -1,0 +1,2 @@
+trojan://afb659e0-ffab-471e-b682-696f8c5b3c47@66.212.28.12:3756?allowInsecure=1&insecure=1&type=tcp&security=tls&sni=t06.emfast.top#%F0%9F%87%BA%F0%9F%87%B8%20US-121%20%7C%20TROJAN%20%7C%20TG%20%E2%9C%85%20%7C%20AI%20%E2%9D%8C
+trojan://afb659e0-ffab-471e-b682-696f8c5b3c47@t07.emfast.top:8620?security=tls&insecure=0&headerType=none&type=tcp&allowInsecure=0&sni=t07.emfast.top#%F0%9F%87%BA%F0%9F%87%B8%20US-173%20%7C%20TROJAN%20%7C%20TG%20%E2%9C%85%20%7C%20AI%20%E2%9D%8C
