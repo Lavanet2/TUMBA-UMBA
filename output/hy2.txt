@@ -1,1 +1,1 @@
-hysteria2://dongtaiwang.com@62.210.124.146:22000?insecure=1&sni=www.microsoft.com#%F0%9F%87%AB%F0%9F%87%B7%20FR-09%20%7C%20HY2%20%7C%20TG%20%E2%9C%85%20%7C%20AI%20%E2%9D%8C
+hysteria2://dongtaiwang.com@62.210.124.146:22000?insecure=1&sni=www.microsoft.com#%F0%9F%87%AB%F0%9F%87%B7%20FR-04%20%7C%20HY2%20%7C%20TG%20%E2%9C%85%20%7C%20AI%20%E2%9D%8C

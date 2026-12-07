@@ -1,1 +1,1 @@
-vless://09205d53-3468-4c90-ad19-43f261741104@cz-next.mediastvor.cc:443?type=grpc&security=tls&sni=cz-next.mediastvor.cc&fp=firefox&alpn=h2&serviceName=r7Kp4mN9tQ2v&mode=gun#%F0%9F%87%A8%F0%9F%87%BF%20CZ-01%20%7C%20VLESS%20%7C%20TG%20%E2%9C%85%20%7C%20AI%20%E2%9D%8C
+vless://c7124b1a-1ca6-4086-8d1b-ba777674e59a@cz-next.mediastvor.cc:443?type=grpc&security=tls&sni=cz-next.mediastvor.cc&fp=firefox&alpn=h2&serviceName=r7Kp4mN9tQ2v&mode=gun#%F0%9F%87%A8%F0%9F%87%BF%20CZ-01%20%7C%20VLESS%20%7C%20TG%20%E2%9C%85%20%7C%20AI%20%E2%9D%8C
