@@ -1,2 +1,1 @@
-trojan://UX82473651@185.14.47.138:443?type=tcp&security=tls&sni=peaceful-lamprey.otter826.click&allowInsecure=1#%F0%9F%87%AD%F0%9F%87%B0%20HK-02%20%7C%20TROJAN%20%7C%20TG%20%E2%9C%85%20%7C%20AI%20%E2%9D%8C
-trojan://ca71cf46-cebd-42f1-8c1f-42f60dac6246@sclass-c2.catcat321.com:20003?security=tls&sni=hk.catxstar.com&type=tcp&headerType=none#%F0%9F%87%BA%F0%9F%87%B8%20US-62%20%7C%20TROJAN%20%7C%20TG%20%E2%9C%85%20%7C%20AI%20%E2%9D%8C
+trojan://ca71cf46-cebd-42f1-8c1f-42f60dac6246@217.217.222.230:20003?sni=hk.catxstar.com#%F0%9F%87%AC%F0%9F%87%A7%20GB-10%20%7C%20TROJAN%20%7C%20TG%20%E2%9C%85%20%7C%20AI%20%E2%9D%8C
