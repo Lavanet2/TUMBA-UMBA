@@ -1,1 +1,2 @@
-ss://YWVzLTI1Ni1nY206WlJwZ2FCZUd4dEVOSVhndmhwa1pCS3o5R25XUlMyZFljeDlPK2EyaXdOND0@107.149.35.18:19999#%F0%9F%87%AB%F0%9F%87%AE%20FI-01%20%7C%20SS%20%7C%20TG%20%E2%9C%85%20%7C%20AI%20%E2%9D%8C
+vless://652c1a22-1b2a-42f0-8b01-16de5ca99da3@leviko-fi2936.shopingggg.ir:52014?encryption=none&flow=xtls-rprx-vision&fp=chrome&pbk=JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s&security=reality&sid=d4b7e8c1a9f2b3e5&sni=cloudflare.com&type=tcp#%F0%9F%87%AB%F0%9F%87%AE%20FI-01%20%7C%20VLESS%20%7C%20TG%20%E2%9C%85%20%7C%20AI%20%E2%9D%8C
+vless://d5d738da-85e7-5ed0-fad0-491488c77ccf@46.62.152.237:8009?flow=&type=tcp&headerType=none&security=tls&sni=hy.cksurge.ir&fp=chrome#%F0%9F%87%AB%F0%9F%87%AE%20FI-02%20%7C%20VLESS%20%7C%20TG%20%E2%9C%85%20%7C%20AI%20%E2%9D%8C
