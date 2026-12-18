@@ -1,1 +1,2 @@
-vless://3716f057-f2d3-4924-8998-7a5729af7304@81.90.17.116:777?mode=gun&security=reality&encryption=none&pbk=gZOtLZfYWKRYVhsOy4Ks9-mxZRxRyQ3BTpSUOsKafyU&fp=firefox&type=grpc&sni=it.nvidia.com&sid=8a0cce76#%F0%9F%87%B5%F0%9F%87%B1%20PL-01%20%7C%20VLESS%20%7C%20TG%20%E2%9C%85%20%7C%20AI%20%E2%9D%8C
+vless://bd6c11e0-0233-4fb1-ba97-8d5f16d7155f@185.193.30.94:2083?security=tls&host=site.check-looks.space&fp=chrome&type=ws&sni=site.check-looks.space#%F0%9F%87%B5%F0%9F%87%B1%20PL-01%20%7C%20VLESS%20%7C%20TG%20%E2%9C%85%20%7C%20AI%20%E2%9D%8C
+vless://aa3a0bcb-41e9-42cf-b083-b1fce7fc950f@144.31.171.1:443?security=tls&encryption=none&insecure=0&type=grpc&allowInsecure=0&sni=pl2.omgcloud.ru#%F0%9F%87%B5%F0%9F%87%B1%20PL-02%20%7C%20VLESS%20%7C%20TG%20%E2%9C%85%20%7C%20AI%20%E2%9D%8C

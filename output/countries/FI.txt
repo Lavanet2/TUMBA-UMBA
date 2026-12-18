@@ -1,2 +1,1 @@
-ss://YWVzLTI1Ni1nY206RGdNeXdYS3FvakhYZXVYWThoT0phWUdQRmNqd2VDSUplRDVjZGcvY1VVWT0@213.176.92.148:40647#%F0%9F%87%AB%F0%9F%87%AE%20FI-01%20%7C%20SS%20%7C%20TG%20%E2%9C%85%20%7C%20AI%20%E2%9D%8C
-vless://c57dfe75-f85d-45db-a59a-56ec1563ea84@65.109.182.74:8585?security=none&type=tcp&sni=65.109.182.74#%F0%9F%87%AB%F0%9F%87%AE%20FI-02%20%7C%20VLESS%20%7C%20TG%20%E2%9C%85%20%7C%20AI%20%E2%9D%8C
+vless://1a8cc0eb-42e0-4ab1-a75a-1a94e387acb0@fi-161-ovma.new-wave-split.site:443?type=tcp&security=reality&sni=fi-161-ovma.new-wave-split.site&pbk=Cd3Sl_h-wOT4ly1FCJunhHcaPJ0mFSjwe863j-nXiRY&sid=b9c6277885860587&spx=/&fp=firefox&flow=xtls-rprx-vision#%F0%9F%87%AB%F0%9F%87%AE%20FI-01%20%7C%20VLESS%20%7C%20TG%20%E2%9C%85%20%7C%20AI%20%E2%9D%8C
