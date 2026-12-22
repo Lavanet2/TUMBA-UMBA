@@ -1,22 +1,38 @@
 {
-  "updated_at": "2026-12-22T00:07:24+00:00",
-  "found_links": 14296,
-  "unique_servers": 8619,
-  "tcp_ok": 3971,
-  "base_ok": 883,
-  "telegram_ok": 875,
+  "updated_at": "2026-12-22T04:42:00+00:00",
+  "found_links": 12989,
+  "unique_servers": 6959,
+  "tcp_ok": 3023,
+  "base_ok": 506,
+  "telegram_ok": 500,
   "claude_ok": 0,
   "best": 0,
   "in_subscription": 200,
   "by_protocol": {
-    "VLESS": 75,
-    "VMESS": 39,
-    "TROJAN": 1,
-    "SS": 85,
-    "HY2": 0
+    "VLESS": 51,
+    "VMESS": 109,
+    "TROJAN": 3,
+    "SS": 36,
+    "HY2": 1
   },
   "by_country": {
-    "CA": 9,
-    "US": 191
+    "BE": 5,
+    "CA": 16,
+    "CO": 2,
+    "DE": 25,
+    "FR": 14,
+    "GB": 19,
+    "HK": 5,
+    "IE": 1,
+    "IT": 1,
+    "JP": 12,
+    "KR": 1,
+    "MX": 3,
+    "NL": 36,
+    "SE": 2,
+    "SG": 3,
+    "TJ": 2,
+    "TW": 2,
+    "US": 51
   }
 }
