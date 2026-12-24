@@ -1,1 +1,2 @@
-trojan://ca71cf46-cebd-42f1-8c1f-42f60dac6246@sclass-c2.catcat321.com:20003?security=tls&sni=hk.catxstar.com&type=tcp&headerType=none#%F0%9F%87%BA%F0%9F%87%B8%20US-08%20%7C%20TROJAN%20%7C%20TG%20%E2%9C%85%20%7C%20AI%20%E2%9D%8C
+trojan://UX82473651@logical-kodiak.otter826.click:443?security=tls&sni=logical-kodiak.otter826.click#%F0%9F%87%AF%F0%9F%87%B5%20JP-02%20%7C%20TROJAN%20%7C%20TG%20%E2%9C%85%20%7C%20AI%20%E2%9D%8C
+trojan://ca71cf46-cebd-42f1-8c1f-42f60dac6246@sclass-c2.catcat321.com:20003?allowInsecure=0&security=tls&sni=hk.catxstar.com#%F0%9F%87%BA%F0%9F%87%B8%20US-23%20%7C%20TROJAN%20%7C%20TG%20%E2%9C%85%20%7C%20AI%20%E2%9D%8C
