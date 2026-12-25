@@ -1,1 +1,1 @@
-ss://Y2hhY2hhMjAtaWV0Zi1wb2x5MTMwNTpBZGF3ZmZGTUh5bWxhc1JiMFZPUDNIRmY3c1RHNXNKeA@152.53.1.57:8388#%F0%9F%87%A6%F0%9F%87%B9%20AT-01%20%7C%20SS%20%7C%20TG%20%E2%9C%85%20%7C%20AI%20%E2%9D%8C
+vless://54a84681-99f5-4cff-b42a-832746b0877d@xx.jimobenpao.com:443?alpn=http/1.1&fp=chrome&host=xx.jimobenpao.com&path=/&security=tls&sni=xx.jimobenpao.com&type=ws#%F0%9F%87%A6%F0%9F%87%B9%20AT-01%20%7C%20VLESS%20%7C%20TG%20%E2%9C%85%20%7C%20AI%20%E2%9D%8C
