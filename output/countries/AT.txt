@@ -1,1 +1,1 @@
-vless://54a84681-99f5-4cff-b42a-832746b0877d@xx.jimobenpao.com:443?alpn=http/1.1&fp=chrome&host=xx.jimobenpao.com&path=/&security=tls&sni=xx.jimobenpao.com&type=ws#%F0%9F%87%A6%F0%9F%87%B9%20AT-01%20%7C%20VLESS%20%7C%20TG%20%E2%9C%85%20%7C%20AI%20%E2%9D%8C
+vless://891f0db1-7a8c-40b5-9c47-39f540e12c64@45.88.183.55:443?encryption=none&security=reality&sni=bdc5a0t.lt3.h1clayd.click&fp=firefox&pbk=I-cI3okOx4SiWx96IJOm9T0EZV-MX_7NwZ4DeKS1WDo&sid=0b7a02ad3ef5b4e3&type=tcp&headerType=none#%F0%9F%87%A6%F0%9F%87%B9%20AT-01%20%7C%20VLESS%20%7C%20TG%20%E2%9C%85%20%7C%20AI%20%E2%9D%8C
